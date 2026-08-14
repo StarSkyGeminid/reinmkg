@@ -150,7 +150,7 @@ class _EarthquakeBasicDataState extends State<EarthquakeBasicData> {
     } else if (warning.contains('PD-1')) {
       return 'pd1';
     } else if (warning.contains('PD-2')) {
-      return 'pd3';
+      return 'pd2';
     } else if (warning.contains('PD-3')) {
       return 'pd3';
     } else if (warning.contains('PD-4')) {

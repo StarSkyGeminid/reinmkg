@@ -42,6 +42,10 @@ class SettingsCubit extends Cubit<SettingsState> {
   void updateLanguage(String language) {
     try {
       setLanguageUsecase(language);
+      settings = SettingsEntity(
+        language: language,
+        isMetric: settings?.isMetric ?? true,
+      );
       emit(SettingsLoaded(language: language, isMetric: settings!.isMetric));
     } catch (e) {
       emit(SettingsFailure(e.toString()));
@@ -52,6 +56,10 @@ class SettingsCubit extends Cubit<SettingsState> {
   void updateUnit(bool isMetric) {
     try {
       setMeasurementUnitUsecase(isMetric);
+      settings = SettingsEntity(
+        language: settings?.language ?? 'en',
+        isMetric: isMetric,
+      );
       emit(SettingsLoaded(language: settings!.language, isMetric: isMetric));
     } catch (e) {
       emit(SettingsFailure(e.toString()));

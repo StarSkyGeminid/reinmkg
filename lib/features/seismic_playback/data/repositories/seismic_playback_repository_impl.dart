@@ -16,8 +16,8 @@ class SeismicPlaybackRepositoryImpl implements SeismicPlaybackRepository {
         eventId,
       );
       return remote;
-    } catch (_) {
-      throw Exception('Failed to fetch Earthquake PGA data');
+    } catch (e) {
+      throw Exception('Failed to fetch Earthquake PGA data: $e');
     }
   }
 }

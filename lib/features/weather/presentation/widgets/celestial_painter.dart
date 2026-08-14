@@ -253,8 +253,7 @@ class CelestialPainter extends CustomPainter {
         ..scaleByDouble(1 - 2 * phase, 1.0, 0, 1.0)
         ..translateByDouble(-center.dx, -center.dy, 0, 1.0);
 
-      path.transform(matrix.storage);
-      canvas.drawPath(path, shadowPaint);
+      canvas.drawPath(path.transform(matrix.storage), shadowPaint);
     } else {
       final rect = Rect.fromCircle(center: center, radius: radius);
       final path = Path()
@@ -266,8 +265,7 @@ class CelestialPainter extends CustomPainter {
         ..scaleByDouble(2 * phase - 1, 1.0, 0, 1.0)
         ..translateByDouble(-center.dx, -center.dy, 0, 1.0);
 
-      path.transform(matrix.storage);
-      canvas.drawPath(path, shadowPaint);
+      canvas.drawPath(path.transform(matrix.storage), shadowPaint);
     }
   }
 

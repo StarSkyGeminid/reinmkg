@@ -36,17 +36,17 @@ class _SeismicPlaybackPageState extends State<SeismicPlaybackPage> {
   late final SeismicPlaybackCubit _cubit;
   final _mapController = MapController();
 
-  List<Color> mmiColor = [
-    const Color(0xFF0028DD),
-    const Color(0xFF007ACC),
-    const Color(0xFF11CA57),
-    const Color(0xFF81E31D),
-    const Color(0xFFE7ED0A),
-    const Color(0xFFFEDF0A),
-    const Color(0xFFFEAF0A),
-    const Color(0xFFFF6F08),
-    const Color(0xFFFF3009),
-    const Color(0xFFDD1304),
+  static const List<Color> mmiColor = [
+    Color(0xFF0028DD),
+    Color(0xFF007ACC),
+    Color(0xFF11CA57),
+    Color(0xFF81E31D),
+    Color(0xFFE7ED0A),
+    Color(0xFFFEDF0A),
+    Color(0xFFFEAF0A),
+    Color(0xFFFF6F08),
+    Color(0xFFFF3009),
+    Color(0xFFDD1304),
   ];
 
   @override
@@ -253,10 +253,6 @@ class _SeismicPlaybackPageState extends State<SeismicPlaybackPage> {
     );
   }
 
-  @override
-  void dispose() {
-    super.dispose();
-  }
 }
 
 class PgaMarker extends Marker {

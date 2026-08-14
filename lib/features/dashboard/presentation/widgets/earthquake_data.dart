@@ -59,9 +59,7 @@ class _EarthquakeDataState extends State<EarthquakeData> {
         final unit = isMetric
             ? Strings.of(context).unitKm
             : Strings.of(context).unitMiles;
-        final depthValue = depth != null
-            ? (isMetric ? depth : depth).round().toString()
-            : '-';
+        final depthValue = depth != null ? depth.round().toString() : '-';
 
         return _earthquakeInfo(
           Symbols.straighten,

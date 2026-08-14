@@ -79,7 +79,7 @@ class WarningZoneModel extends WarningZoneEntity {
   @override
   Map<String, dynamic> toJson() {
     return {
-      'distric': district,
+      'district': district,
       'province': province,
       'level': level?.name,
       'dateTime': dateTime?.toIso8601String(),

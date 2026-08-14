@@ -45,8 +45,8 @@ class PointModel extends PointEntity {
     );
   }
 
-  PointModel copyWith({double? latitiude, double? longitude}) => PointModel(
-    latitude: latitude ?? this.longitude,
+  PointModel copyWith({double? latitude, double? longitude}) => PointModel(
+    latitude: latitude ?? this.latitude,
     longitude: longitude ?? this.longitude,
   );
 

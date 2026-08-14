@@ -26,7 +26,7 @@ enum WarningZoneLevel {
 }
 
 extension WarningZoneLevelExtension on WarningZoneLevel {
-  String get instuction {
+  String get instruction {
     switch (this) {
       case (WarningZoneLevel.waspada):
         return "Pemerintah Propinsi/Kab/Kota yang berada pada status \"Waspada\" diharap memperhatikan dan segera mengarahkan masyarakat untuk menjauhi pantai dan tepian sungai";

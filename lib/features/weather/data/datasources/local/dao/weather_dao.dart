@@ -7,6 +7,9 @@ abstract class WeatherDao {
   @Insert(onConflict: OnConflictStrategy.replace)
   Future<void> insertWeathers(List<WeatherModel> listWeathers);
 
+  @Insert(onConflict: OnConflictStrategy.replace)
+  Future<void> insertWeather(WeatherModel weather);
+
   @Query('DELETE FROM weather')
   Future<void> deleteWeather();
 

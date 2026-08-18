@@ -11,7 +11,9 @@ abstract class LocalWeatherService {
 
   Future<void> replaceWeathers(List<WeatherModel> listWeatherModel);
 
-  Future<void> replaceDailyWeathers(List<DailyWeatherModel> listWeatherModel);
+  Future<void> replaceDailyWeathers(List<DailyWeatherModel> listDailyWeatherModel);
+
+  Future<void> cacheCurrentWeather(WeatherModel weather);
 }
 
 class LocalWeatherServiceImpl implements LocalWeatherService {
@@ -80,6 +82,11 @@ class LocalWeatherServiceImpl implements LocalWeatherService {
         listDailyWeatherModel,
       );
     });
+  }
+
+  @override
+  Future<void> cacheCurrentWeather(WeatherModel weather) {
+    return _appDatabase.weatherDao.insertWeather(weather);
   }
 
   int _getNowSubtractedEpoch() {

@@ -14,7 +14,9 @@ class WeatherRepositoryImpl implements WeatherRepository {
   @override
   Future<WeatherEntity> getCurrentWeather(String locationId) async {
     try {
-      return _remoteWeatherService.getCurrentWeather(locationId);
+      final weather = await _remoteWeatherService.getCurrentWeather(locationId);
+      _localWeatherService.cacheCurrentWeather(weather);
+      return weather;
     } catch (e) {
       return _localWeatherService.getCurrentWeather();
     }

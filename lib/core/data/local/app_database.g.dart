@@ -123,7 +123,7 @@ class _$AppDatabase extends AppDatabase {
           'CREATE TABLE IF NOT EXISTS `point` (`id` TEXT, `eventId` TEXT, `latitude` REAL, `longitude` REAL, FOREIGN KEY (`eventId`) REFERENCES `earthquake` (`id`) ON UPDATE NO ACTION ON DELETE CASCADE, PRIMARY KEY (`id`))',
         );
         await database.execute(
-          'CREATE TABLE IF NOT EXISTS `tsunami` (`id` TEXT, `eventId` TEXT, `shakemap` TEXT, `wzmapUrl` TEXT, `ttmapUrl` TEXT, `ssmmapUrl` TEXT, FOREIGN KEY (`eventId`) REFERENCES `earthquake` (`id`) ON UPDATE NO ACTION ON DELETE CASCADE, PRIMARY KEY (`id`))',
+          'CREATE TABLE IF NOT EXISTS `tsunami` (`id` TEXT, `eventId` TEXT, `shakemap` TEXT, `wzmapUrl` TEXT, `ttmapUrl` TEXT, `sshmmapUrl` TEXT, FOREIGN KEY (`eventId`) REFERENCES `earthquake` (`id`) ON UPDATE NO ACTION ON DELETE CASCADE, PRIMARY KEY (`id`))',
         );
         await database.execute(
           'CREATE TABLE IF NOT EXISTS `warning_zone` (`id` TEXT, `eventId` TEXT, `province` TEXT, `district` TEXT, `level` INTEGER, `dateTime` INTEGER, FOREIGN KEY (`eventId`) REFERENCES `tsunami` (`id`) ON UPDATE NO ACTION ON DELETE CASCADE, PRIMARY KEY (`id`))',
@@ -258,6 +258,14 @@ class _$WeatherDao extends WeatherDao {
   Future<void> insertWeathers(List<WeatherModel> listWeathers) async {
     await _weatherModelInsertionAdapter.insertList(
       listWeathers,
+      OnConflictStrategy.replace,
+    );
+  }
+
+  @override
+  Future<void> insertWeather(WeatherModel weather) async {
+    await _weatherModelInsertionAdapter.insert(
+      weather,
       OnConflictStrategy.replace,
     );
   }
@@ -656,7 +664,7 @@ class _$TsunamiDao extends TsunamiDao {
           'shakemap': item.shakemap,
           'wzmapUrl': item.wzmapUrl,
           'ttmapUrl': item.ttmapUrl,
-          'ssmmapUrl': item.sshmmapUrl,
+          'sshmmapUrl': item.sshmmapUrl,
         },
       );
 
@@ -678,7 +686,7 @@ class _$TsunamiDao extends TsunamiDao {
         shakemap: row['shakemap'] as String?,
         wzmapUrl: row['wzmapUrl'] as String?,
         ttmapUrl: row['ttmapUrl'] as String?,
-        sshmmapUrl: row['ssmmapUrl'] as String?,
+        sshmmapUrl: row['sshmmapUrl'] as String?,
       ),
       arguments: [eventId],
     );

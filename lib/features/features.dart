@@ -8,3 +8,4 @@ export 'earthquake/earthquake.dart';
 export 'seismic_playback/seismic_playback.dart';
 export 'nowcast/nowcast.dart';
 export 'celestial/celestial.dart';
+export 'glossary/glossary.dart';

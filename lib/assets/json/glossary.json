@@ -1,0 +1,248 @@
+{
+  "categories": [
+    {
+      "id": "earthquake",
+      "name": {"en": "Earthquake", "id": "Gempabumi"},
+      "terms": [
+        {
+          "term": {"en": "Magnitude", "id": "Magnitudo"},
+          "definition": {"en": "A measure of the energy released by an earthquake, determined from seismograph recordings. BMKG uses moment magnitude (Mw) and local magnitude (ML). Each unit increase represents about 32 times more energy.", "id": "Ukuran energi yang dilepaskan oleh gempa bumi, ditentukan dari pencatatan seismograf. BMKG menggunakan magnitudo momen (Mw) dan magnitudo lokal (ML). Setiap kenaikan satu satuan mewakili sekitar 32 kali lipat energi."}
+        },
+        {
+          "term": {"en": "Depth", "id": "Kedalaman"},
+          "definition": {"en": "The vertical distance from the earthquake's hypocenter to the Earth's surface, measured in kilometers. Shallow earthquakes (less than 70 km) generally cause more damage than deep ones.", "id": "Jarak vertikal dari hiposenter gempa bumi ke permukaan bumi, diukur dalam kilometer. Gempa dangkal (kurang dari 70 km) umumnya menimbulkan kerusakan lebih besar dibanding gempa dalam."}
+        },
+        {
+          "term": {"en": "PGA (Peak Ground Acceleration)", "id": "PGA (Peak Ground Acceleration)"},
+          "definition": {"en": "The maximum ground acceleration during an earthquake, measured in units of g (gravity). PGA reflects how strongly the ground shakes at a specific location and is used in seismic hazard analysis and structural engineering.", "id": "Percepatan tanah maksimum selama gempa bumi, diukur dalam satuan g (gravitasi). PGA mencerminkan seberapa kuat tanah bergetar di lokasi tertentu dan digunakan dalam analisis bahaya seismik serta rekayasa struktur."}
+        },
+        {
+          "term": {"en": "MMI I", "id": "MMI I"},
+          "definition": {"en": "Not felt except by a very few under especially favorable circumstances.", "id": "Getaran tidak dirasakan kecuali dalam keadaan luar biasa oleh beberapa orang."}
+        },
+        {
+          "term": {"en": "MMI II", "id": "MMI II"},
+          "definition": {"en": "Felt by a few people at rest; hanging lightweight objects swing.", "id": "Getaran dirasakan oleh beberapa orang, benda-benda ringan yang digantung bergoyang."}
+        },
+        {
+          "term": {"en": "MMI III", "id": "MMI III"},
+          "definition": {"en": "Vibration felt noticeably indoors; sensation like a passing truck.", "id": "Getaran dirasakan nyata dalam rumah. Terasa getaran seakan-akan ada truk berlalu."}
+        },
+        {
+          "term": {"en": "MMI IV", "id": "MMI IV"},
+          "definition": {"en": "During the day felt by many indoors, by a few outdoors; crockery breaks, windows and doors creak, walls crack.", "id": "Pada siang hari dirasakan oleh orang banyak dalam rumah, di luar oleh beberapa orang, gerabah pecah, jendela/pintu berderik, dan dinding berbunyi."}
+        },
+        {
+          "term": {"en": "MMI V", "id": "MMI V"},
+          "definition": {"en": "Felt by nearly everyone; many awakened; crockery breaks, objects topple, large pillars and objects sway; pendulum clocks may stop.", "id": "Getaran dirasakan oleh hampir semua penduduk, orang banyak terbangun, gerabah pecah, barang-barang terpelanting, tiang-tiang, dan barang besar tampak bergoyang, bandul lonceng dapat berhenti."}
+        },
+        {
+          "term": {"en": "MMI VI", "id": "MMI VI"},
+          "definition": {"en": "Felt by everyone; most people frightened and run outdoors; plaster walls fall and factory chimneys damaged; minor damage.", "id": "Getaran dirasakan oleh semua penduduk. Kebanyakan semua terkejut dan lari keluar, plester dinding jatuh dan cerobong asap pada pabrik rusak, kerusakan ringan."}
+        },
+        {
+          "term": {"en": "MMI VII", "id": "MMI VII"},
+          "definition": {"en": "Everyone runs outdoors. Slight damage to well-built structures; poorly built structures crack or collapse, chimneys break. Felt by people in moving vehicles.", "id": "Tiap-tiap orang keluar rumah. Kerusakan ringan pada rumah-rumah dengan bangunan dan konstruksi yang baik. Sedangkan pada bangunan yang konstruksinya kurang baik terjadi retak-retak bahkan hancur, cerobong asap pecah. Terasa oleh orang yang naik kendaraan."}
+        },
+        {
+          "term": {"en": "MMI VIII", "id": "MMI VIII"},
+          "definition": {"en": "Slight damage to well-constructed buildings; cracks in poorly built ones, walls may separate from frames, factory chimneys and monuments fall, water becomes murky.", "id": "Kerusakan ringan pada bangunan dengan konstruksi yang kuat. Retak-retak pada bangunan degan konstruksi kurang baik, dinding dapat lepas dari rangka rumah, cerobong asap pabrik dan monumen-monumen roboh, air menjadi keruh."}
+        },
+        {
+          "term": {"en": "MMI IX", "id": "MMI IX"},
+          "definition": {"en": "Damage to strong buildings; house frames become misaligned, many cracks. Houses appear to shift from foundations. Indoor pipes break.", "id": "Kerusakan pada bangunan yang kuat, rangka-rangka rumah menjadi tidak lurus, banyak retak. Rumah tampak agak berpindah dari pondamennya. Pipa-pipa dalam rumah putus."}
+        },
+        {
+          "term": {"en": "MMI X", "id": "MMI X"},
+          "definition": {"en": "Sturdy wooden buildings destroyed; house frames separated from foundations; ground cracks, rails bend, landslides along rivers and steep terrain.", "id": "Bangunan dari kayu yang kuat rusak, rangka rumah lepas dari pondasinya, tanah terbelah rel melengkung, tanah longsor di tiap-tiap sungai dan di tanah-tanah yang curam."}
+        },
+        {
+          "term": {"en": "MMI XI", "id": "MMI XI"},
+          "definition": {"en": "Few buildings remain standing. Bridges damaged, ground subsides. Underground pipes completely unusable, ground cracks severely, rails bend greatly.", "id": "Bangunan-bangunan hanya sedikit yang tetap berdiri. Jembatan rusak, terjadi lembah. Pipa dalam tanah tidak dapat dipakai sama sekali, tanah terbelah, rel melengkung sekali."}
+        },
+        {
+          "term": {"en": "MMI XII", "id": "MMI XII"},
+          "definition": {"en": "Total destruction. Waves visible on the ground surface. Landscape darkened. Objects thrown into the air.", "id": "Hancur sama sekali, Gelombang tampak pada permukaan tanah. Pemandangan menjadi gelap. Benda-benda terlempar ke udara."}
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "name": {"en": "Weather", "id": "Cuaca"},
+      "terms": [
+        {
+          "term": {"en": "Clear Skies", "id": "Cerah"},
+          "definition": {"en": "Weather condition with no or very little cloud cover, generally sunny conditions.", "id": "Kondisi cuaca dengan tutupan awan sangat sedikit atau tidak ada, umumnya cerah."}
+        },
+        {
+          "term": {"en": "Partly Cloudy", "id": "Cerah Berawan"},
+          "definition": {"en": "Weather with partial cloud cover, alternating between sunny and cloudy conditions.", "id": "Cuaca dengan sebagian langit tertutup awan, bergantian antara cerah dan berawan."}
+        },
+        {
+          "term": {"en": "Mostly Cloudy", "id": "Sebagian Besar Berawan"},
+          "definition": {"en": "Weather where most of the sky is covered by clouds, with only small gaps of clear sky.", "id": "Cuaca di mana sebagian besar langit tertutup awan, hanya sedikit celah langit cerah."}
+        },
+        {
+          "term": {"en": "Overcast", "id": "Mendung"},
+          "definition": {"en": "Sky completely covered by clouds with no visible gaps, often gray and gloomy.", "id": "Langit sepenuhnya tertutup awan tanpa celah, sering berwarna abu-abu dan redup."}
+        },
+        {
+          "term": {"en": "Light Rain", "id": "Hujan Ringan"},
+          "definition": {"en": "Rain with low intensity, rainfall rate less than 2.5 mm per hour.", "id": "Hujan dengan intensitas rendah, curah hujan kurang dari 2,5 mm per jam."}
+        },
+        {
+          "term": {"en": "Rain", "id": "Hujan Sedang"},
+          "definition": {"en": "Rain with moderate intensity, rainfall rate between 2.5 and 7.5 mm per hour.", "id": "Hujan dengan intensitas sedang, curah hujan antara 2,5 hingga 7,5 mm per jam."}
+        },
+        {
+          "term": {"en": "Heavy Rain", "id": "Hujan Lebat"},
+          "definition": {"en": "Rain with high intensity, rainfall rate more than 7.5 mm per hour, may cause local flooding.", "id": "Hujan dengan intensitas tinggi, curah hujan lebih dari 7,5 mm per jam, dapat menyebabkan banjir lokal."}
+        },
+        {
+          "term": {"en": "Humidity", "id": "Kelembapan"},
+          "definition": {"en": "The amount of water vapor in the air, expressed as a percentage. High humidity makes the air feel warmer.", "id": "Jumlah uap air dalam udara, dinyatakan dalam persentase. Kelembapan tinggi membuat udara terasa lebih hangat."}
+        }
+      ]
+    },
+    {
+      "id": "maritime",
+      "name": {"en": "Maritime", "id": "Maritim"},
+      "terms": [
+        {
+          "term": {"en": "Moderate Waves", "id": "Gelombang Sedang"},
+          "definition": {"en": "Wave height between 1.25 and 2.5 meters. Small to medium vessels should exercise caution.", "id": "Ketinggian gelombang antara 1,25 hingga 2,5 meter. Kapal kecil hingga menengah disarankan berhati-hati."}
+        },
+        {
+          "term": {"en": "High Waves", "id": "Gelombang Tinggi"},
+          "definition": {"en": "Wave height between 2.5 and 4 meters. Dangerous for small and medium vessels.", "id": "Ketinggian gelombang antara 2,5 hingga 4 meter. Berbahaya bagi kapal kecil dan menengah."}
+        },
+        {
+          "term": {"en": "Very High Waves", "id": "Gelombang Sangat Tinggi"},
+          "definition": {"en": "Wave height between 4 and 6 meters. Very dangerous for all vessels, including large ones.", "id": "Ketinggian gelombang antara 4 hingga 6 meter. Sangat berbahaya bagi semua kapal, termasuk yang besar."}
+        },
+        {
+          "term": {"en": "Extreme Waves", "id": "Gelombang Ekstrem"},
+          "definition": {"en": "Wave height greater than 6 meters. Extremely dangerous, all maritime activities should be avoided.", "id": "Ketinggian gelombang lebih dari 6 meter. Sangat berbahaya, semua aktivitas maritim harus dihindari."}
+        },
+        {
+          "term": {"en": "Wind Direction", "id": "Arah Angin"},
+          "definition": {"en": "The compass direction from which the wind originates, expressed in 8 cardinal and intercardinal directions (N, NE, E, SE, S, SW, W, NW).", "id": "Arah kompas dari mana angin berasal, dinyatakan dalam 8 arah mata angin (N, NE, E, SE, S, SW, W, NW)."}
+        },
+        {
+          "term": {"en": "Wind Speed", "id": "Kecepatan Angin"},
+          "definition": {"en": "The speed of air movement, typically measured in knots (kn) for maritime forecasts and kilometers per hour (km/h) for land forecasts.", "id": "Kecepatan pergerakan udara, umumnya diukur dalam knot (kn) untuk prakiraan maritim dan kilometer per jam (km/h) untuk prakiraan darat."}
+        },
+        {
+          "term": {"en": "Wave Height", "id": "Tinggi Gelombang"},
+          "definition": {"en": "The vertical distance between the crest and trough of a wave, measured in meters. BMKG categorizes wave height into moderate, high, very high, and extreme.", "id": "Jarak vertikal antara puncak dan dasar gelombang, diukur dalam meter. BMKG mengkategorikan tinggi gelombang menjadi sedang, tinggi, sangat tinggi, dan ekstrem."}
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "name": {"en": "Radar", "id": "Radar"},
+      "terms": [
+        {
+          "term": {"en": "dBZ (Decibel relative to Z)", "id": "dBZ (Desibel relatif terhadap Z)"},
+          "definition": {"en": "A logarithmic unit measuring radar reflectivity, which indicates the intensity of precipitation. Values above 40 dBZ indicate moderate to heavy rain; above 50 dBZ indicate very heavy rain or hail.", "id": "Satuan logaritmik yang mengukur reflektivitas radar, menunjukkan intensitas curah hujan. Nilai di atas 40 dBZ menunjukkan hujan sedang hingga lebat; di atas 50 dBZ menunjukkan hujan sangat lebat atau hujan es."}
+        },
+        {
+          "term": {"en": "CMAX (Composite Maximum)", "id": "CMAX (Composite Maximum)"},
+          "definition": {"en": "A radar product showing the maximum reflectivity value at any elevation angle for each horizontal position. Useful for identifying the most intense storm cells.", "id": "Produk radar yang menunjukkan nilai reflektivitas maksimum pada setiap sudut elevasi untuk setiap posisi horizontal. Berguna untuk mengidentifikasi sel badai paling intens."}
+        },
+        {
+          "term": {"en": "CAPPI (Constant Altitude Plan Position Indicator)", "id": "CAPPI (Constant Altitude Plan Position Indicator)"},
+          "definition": {"en": "A radar product displaying reflectivity at a constant altitude above sea level, providing a horizontal cross-section of precipitation at a specific height.", "id": "Produk radar yang menampilkan reflektivitas pada ketinggian konstan di atas permukaan laut, memberikan potongan horizontal presipitasi pada ketinggian tertentu."}
+        },
+        {
+          "term": {"en": "QPF (Quantitative Precipitation Forecast)", "id": "QPF (Quantitative Precipitation Forecast)"},
+          "definition": {"en": "A radar product that estimates the amount of precipitation expected over a specific area and time period, typically measured in millimeters.", "id": "Produk radar yang mengestimasi jumlah presipitasi yang diharapkan di area dan periode waktu tertentu, umumnya diukur dalam milimeter."}
+        },
+        {
+          "term": {"en": "SRI (Surface Rainfall Intensity)", "id": "SRI (Surface Rainfall Intensity)"},
+          "definition": {"en": "A radar product estimating rainfall intensity at the ground surface, derived from radar reflectivity data using Z-R relationships.", "id": "Produk radar yang mengestimasi intensitas hujan di permukaan tanah, diturunkan dari data reflektivitas radar menggunakan hubungan Z-R."}
+        },
+        {
+          "term": {"en": "PAC (Precipitation Accumulation)", "id": "PAC (Precipitation Accumulation)"},
+          "definition": {"en": "A radar product showing accumulated rainfall over a period (1, 6, 12, or 24 hours), useful for monitoring total precipitation and flood potential.", "id": "Produk radar yang menunjukkan akumulasi curah hujan selama periode tertentu (1, 6, 12, atau 24 jam), berguna untuk memantau total presipitasi dan potensi banjir."}
+        },
+        {
+          "term": {"en": "Reflectivity", "id": "Reflektivitas"},
+          "definition": {"en": "A measure of the efficiency of a target in intercepting and returning radar energy, expressed in dBZ. Higher reflectivity generally indicates larger or more numerous precipitation particles.", "id": "Ukuran efisiensi target dalam menangkap dan memantulkan energi radar, dinyatakan dalam dBZ. Reflektivitas lebih tinggi umumnya menunjukkan partikel presipitasi yang lebih besar atau lebih banyak."}
+        }
+      ]
+    },
+    {
+      "id": "satelite",
+      "name": {"en": "Satellite", "id": "Satelit"},
+      "terms": [
+        {
+          "term": {"en": "Infrared Enhanced (IR Enhanced)", "id": "Infrared Enhanced (IR Enhanced)"},
+          "definition": {"en": "A satellite product showing cloud top temperature obtained from radiation at 10.4 micrometer wavelength. Black or blue indicates little cloud formation (clear), while orange to red indicates significant cloud growth and potential Cumulonimbus formation.", "id": "Produk satelit yang menunjukkan suhu puncak awan yang didapat dari pengamatan radiasi pada panjang gelombang 10,4 mikrometer. Warna hitam atau biru menunjukkan tidak terdapat pembentukan awan yang banyak (cerah), sedangkan warna jingga hingga merah menunjukkan pertumbuhan awan yang signifikan dan berpotensi terbentuknya awan Cumulonimbus."}
+        },
+        {
+          "term": {"en": "Natural Color (RGB)", "id": "Natural Color (RGB)"},
+          "definition": {"en": "A satellite product using RGB (Red Green Blue) method combining multiple bands for clearer color identification. Used to observe convective processes, cloud thickness, and cloud microphysics. Available only during daylight hours.", "id": "Produk satelit yang menggunakan metode RGB (Red Green Blue) di mana beberapa band dari data satelit digabungkan sehingga diperoleh identifikasi warna yang lebih jelas. Digunakan untuk mengamati proses konvektifitas, ketebalan awan, serta mikrofisis awan. Hanya tersedia pada saat pagi hingga sore hari."}
+        },
+        {
+          "term": {"en": "Water Vapor Enhanced", "id": "Water Vapor Enhanced"},
+          "definition": {"en": "A satellite product showing atmospheric humidity at middle to upper layers from infrared radiation at 6.2 micrometer wavelength. Brown indicates dry conditions, blue indicates moist conditions. Used to track dry air mass movement from Australia during dry season.", "id": "Produk satelit yang menampilkan kondisi kelembaban atmosfer pada lapisan menengah hingga atas yang didapat dari radiasi infrared pada panjang gelombang 6,2 mikrometer. Warna coklat menunjukkan kondisi kering dan biru menunjukkan kondisi basah. Digunakan untuk mengamati pergerakan massa udara kering dari benua Australia pada musim kemarau."}
+        },
+        {
+          "term": {"en": "Rainfall Potential", "id": "Potensi Curah Hujan"},
+          "definition": {"en": "A satellite-derived product estimating potential rainfall based on the relationship between cloud top temperature and rainfall, categorized as light, moderate, heavy, to very heavy.", "id": "Produk turunan satelit yang mengestimasi potensi curah hujan berdasarkan hubungan antara suhu puncak awan dengan curah hujan, dikategorikan sebagai ringan, sedang, lebat, hingga sangat lebat."}
+        },
+        {
+          "term": {"en": "Visible Imagery", "id": "Citra Visible"},
+          "definition": {"en": "Satellite imagery showing reflectivity from radiation at 0.65 micrometer wavelength, the same wavelength used by the human eye. Records reflected sunlight, so only available during daytime.", "id": "Citra satelit yang menunjukkan reflektivitas yang didapat dari pengamatan radiasi pada panjang gelombang 0,65 mikrometer, panjang gelombang yang sama dengan mata manusia. Merekam radiasi matahari yang dipantulkan, sehingga hanya tersedia pada siang hari."}
+        },
+        {
+          "term": {"en": "Geohotspot", "id": "Geohotspot"},
+          "definition": {"en": "A satellite product detecting forest and land fire potential using infrared brightness temperature data for cloud filtering and hot spot anomaly detection. Also shows smoke dispersion in brown using RGB visible and near infrared channels.", "id": "Produk satelit yang mendeteksi potensi kebakaran hutan dan lahan menggunakan data suhu kecerahan kanal infrared untuk filtering awan serta menentukan anomali suhu panas. Juga menampilkan sebaran asap berwarna coklat menggunakan kanal visibel dan near infrared."}
+        },
+        {
+          "term": {"en": "GSMaP (Global Satellite Mapping of Precipitation)", "id": "GSMaP (Global Satellite Mapping of Precipitation)"},
+          "definition": {"en": "A satellite-based rainfall estimation product combining geostationary satellite (infrared sensor) and polar satellite (microwave sensor) data. Provides rainfall estimates in mm/hour for hourly or daily periods.", "id": "Produk estimasi curah hujan berbasis satelit yang memanfaatkan satelit geostasioner (sensor Infrared) dan satelit polar (sensor microwave). Menyajikan estimasi curah hujan (mm/jam) untuk periode per jam atau harian."}
+        },
+        {
+          "term": {"en": "Cumulonimbus", "id": "Cumulonimbus"},
+          "definition": {"en": "A dense towering vertical cloud associated with thunderstorms and atmospheric instability, capable of producing severe weather including heavy rain, lightning, hail, and tornadoes. Cloud tops can reach the tropopause.", "id": "Awan vertiral yang rapat dan menjulang tinggi yang berkaitan dengan badai petir dan ketidakstabilan atmosfer, mampu menghasilkan cuaca buruk termasuk hujan lebat, petir, hujan es, dan tornado. Puncak awan dapat mencapai tropopause."}
+        }
+      ]
+    },
+    {
+      "id": "celestial",
+      "name": {"en": "Celestial", "id": "Benda Langit"},
+      "terms": [
+        {
+          "term": {"en": "Sunrise", "id": "Terbit Matahari"},
+          "definition": {"en": "The time when the upper edge of the Sun appears above the horizon in the morning. Calculated based on geographic coordinates and date.", "id": "Waktu ketika tepi atas matahari muncul di atas cakrawala pada pagi hari. Dihitung berdasarkan koordinat geografis dan tanggal."}
+        },
+        {
+          "term": {"en": "Sunset", "id": "Terbenam Matahari"},
+          "definition": {"en": "The time when the upper edge of the Sun disappears below the horizon in the evening. Calculated based on geographic coordinates and date.", "id": "Waktu ketika tepi atas matahari hilang di bawah cakrawala pada sore hari. Dihitung berdasarkan koordinat geografis dan tanggal."}
+        },
+        {
+          "term": {"en": "Solar Noon", "id": "Tengah Hari Sejati"},
+          "definition": {"en": "The time when the Sun reaches its highest point in the sky, when the Sun's shadow points directly north or south depending on latitude. Solar radiation intensity is at its maximum.", "id": "Waktu ketika matahari mencapai titik tertinggi di langit, ketika bayangan matahari menunjuk tepat ke utara atau selatan tergantung lintang. Intensitas radiasi matahari berada pada titik maksimum."}
+        },
+        {
+          "term": {"en": "Dawn (Civil Dawn)", "id": "Fajar (Fajar Sipil)"},
+          "definition": {"en": "The time when the Sun's geometric center is 6 degrees below the horizon in the morning. Enough light for outdoor activities without artificial lighting.", "id": "Waktu ketika pusat geometris matahari berada 6 derajat di bawah cakrawala pada pagi hari. Cahaya cukup untuk aktivitas luar tanpa pencahayaan buatan."}
+        },
+        {
+          "term": {"en": "Dusk (Civil Dusk)", "id": "Senja (Senja Sipil)"},
+          "definition": {"en": "The time when the Sun's geometric center is 6 degrees below the horizon in the evening. After this, artificial lighting is needed for outdoor activities.", "id": "Waktu ketika pusat geometris matahari berada 6 derajat di bawah cakrawala pada sore hari. Setelah ini, diperlukan pencahayaan buatan untuk aktivitas luar."}
+        },
+        {
+          "term": {"en": "Golden Hour", "id": "Waktu Keemasan"},
+          "definition": {"en": "The period shortly after sunrise or before sunset when daylight is softer and warmer, with a golden hue. Occurs when the Sun is between 6 degrees below and 6 degrees above the horizon.", "id": "Periode tidak lama setelah terbit matahari atau sebelum terbenam matahari ketika cahaya lebih lembut dan hangat, dengan nuansa keemasan. Terjadi ketika matahari berada antara 6 derajat di bawah dan 6 derajat di atas cakrawala."}
+        },
+        {
+          "term": {"en": "Moon Phase", "id": "Fase Bulan"},
+          "definition": {"en": "The illuminated portion of the Moon as seen from Earth, cycling through 8 named phases: New Moon, Waxing Crescent, First Quarter, Waxing Gibbous, Full Moon, Waning Gibbous, Last Quarter, and Waning Crescent. The complete cycle takes approximately 29.5 days.", "id": "Bagian bulan yang tersinari sebagaimana terlihat dari bumi, berputar dalam 8 fase: Bulan Baru, Bulan Sabit Meningkat, Kuartal Pertama, Bulan Cembung Meningkat, Bulan Purnama, Bulan Cembung Menurun, Kuartal Terakhir, dan Bulan Sabit Menurun. Satu siklus penuh memakan waktu sekitar 29,5 hari."}
+        }
+      ]
+    }
+  ]
+}

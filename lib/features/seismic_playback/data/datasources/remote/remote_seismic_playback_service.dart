@@ -10,9 +10,9 @@ abstract class RemoteSeismicPlaybackService {
 }
 
 class RemoteSeismicPlaybackServiceImpl implements RemoteSeismicPlaybackService {
-  final Dio _dio = Dio();
+  final Dio _dio;
 
-  RemoteSeismicPlaybackServiceImpl();
+  RemoteSeismicPlaybackServiceImpl(this._dio);
 
   @override
   Future<List<EarthquakePgaModel>> getEarthquakePgaData(String eventId) {

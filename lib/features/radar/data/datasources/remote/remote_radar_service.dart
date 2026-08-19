@@ -13,20 +13,9 @@ abstract class RemoteRadarService {
 }
 
 class RemoteRadarServiceImpl implements RemoteRadarService {
-  late final Dio _dio;
+  final Dio _dio;
 
-  RemoteRadarServiceImpl() {
-    _dio = Dio(
-      BaseOptions(
-        connectTimeout: const Duration(seconds: 30),
-        headers: {
-          "Content-Type": "application/json",
-          "User-Agent": "okhttp/4.12.0",
-          "x-api-key": "Oxl195umsKDiEL3IYO3p3rEd",
-        },
-      ),
-    );
-  }
+  RemoteRadarServiceImpl(this._dio);
 
   @override
   Future<List<RadarModel>> getRadars() async {

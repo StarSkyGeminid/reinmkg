@@ -22,9 +22,9 @@ abstract class RemoteEarthquakeService {
 }
 
 class RemoteEarthquakeServiceImpl implements RemoteEarthquakeService {
-  final Dio _dio = Dio();
+  final Dio _dio;
 
-  RemoteEarthquakeServiceImpl();
+  RemoteEarthquakeServiceImpl(this._dio);
 
   @override
   Future<EarthquakeModel> getLastEarthquakeFelt() {

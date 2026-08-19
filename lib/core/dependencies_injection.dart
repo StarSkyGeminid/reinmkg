@@ -29,6 +29,20 @@ Future<void> serviceLocator({
     ),
   );
 
+  sl.registerSingleton<Dio>(
+    Dio(
+      BaseOptions(
+        connectTimeout: const Duration(seconds: 30),
+        headers: {
+          "Content-Type": "application/json",
+          "User-Agent": "okhttp/4.12.0",
+          "x-api-key": dotenv.env['SIDARMA_API_KEY'] ?? '',
+        },
+      ),
+    ),
+    instanceName: 'sidarma',
+  );
+
   if (isSharedPrefsEnable) {
     await _initSharedPrefs(isUnitTest: isUnitTest, prefixBox: prefixBox);
   }
@@ -125,11 +139,11 @@ void _dataSources() {
   );
 
   sl.registerLazySingleton<RemoteRadarService>(
-    () => RemoteRadarServiceImpl(),
+    () => RemoteRadarServiceImpl(sl(instanceName: 'sidarma')),
   );
 
   sl.registerLazySingleton<RemoteEarthquakeService>(
-    () => RemoteEarthquakeServiceImpl(),
+    () => RemoteEarthquakeServiceImpl(sl()),
   );
   sl.registerLazySingleton<LocalEarthquakeService>(
     () => LocalEarthquakeServiceImpl(sl()),
@@ -140,14 +154,14 @@ void _dataSources() {
   );
 
   sl.registerLazySingleton<RemoteSeismicPlaybackService>(
-    () => RemoteSeismicPlaybackServiceImpl(),
+    () => RemoteSeismicPlaybackServiceImpl(sl()),
   );
 
   sl.registerLazySingleton<RemoteMaritimeWeatherService>(
-    () => RemoteMaritimeWeatherServiceImpl(),
+    () => RemoteMaritimeWeatherServiceImpl(sl()),
   );
   sl.registerLazySingleton<RemoteNowcastService>(
-    () => RemoteNowcastServiceImpl(),
+    () => RemoteNowcastServiceImpl(sl()),
   );
   sl.registerLazySingleton<LocalCelestialService>(
     () => LocalCelestialServiceImpl(),

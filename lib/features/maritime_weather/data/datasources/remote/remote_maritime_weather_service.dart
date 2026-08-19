@@ -14,9 +14,9 @@ abstract class RemoteMaritimeWeatherService {
 }
 
 class RemoteMaritimeWeatherServiceImpl implements RemoteMaritimeWeatherService {
-  final Dio _dio = Dio();
+  final Dio _dio;
 
-  RemoteMaritimeWeatherServiceImpl();
+  RemoteMaritimeWeatherServiceImpl(this._dio);
 
   @override
   Future<List<WaterWaveModel>> getWaterWaves() async {

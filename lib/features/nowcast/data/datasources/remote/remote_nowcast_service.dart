@@ -11,9 +11,9 @@ abstract class RemoteNowcastService {
 }
 
 class RemoteNowcastServiceImpl implements RemoteNowcastService {
-  final Dio _dio = Dio();
+  final Dio _dio;
 
-  RemoteNowcastServiceImpl();
+  RemoteNowcastServiceImpl(this._dio);
 
   @override
   Future<List<WeatherNowcastModel>> getNowcasts() async {

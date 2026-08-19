@@ -116,6 +116,10 @@ void _repositories() {
   sl.registerLazySingleton<CelestialRepository>(
     () => CelestialRepositoryImpl(sl()),
   );
+
+  sl.registerLazySingleton<GlossaryRepository>(
+    () => GlossaryRepositoryImpl(sl()),
+  );
 }
 
 /// Register dataSources
@@ -165,6 +169,10 @@ void _dataSources() {
   );
   sl.registerLazySingleton<LocalCelestialService>(
     () => LocalCelestialServiceImpl(),
+  );
+
+  sl.registerLazySingleton<LocalGlossaryService>(
+    () => LocalGlossaryServiceImpl(),
   );
 }
 
@@ -275,6 +283,13 @@ void _useCase() {
   sl.registerLazySingleton<GetCelestialDataUsecase>(
     () => GetCelestialDataUsecase(sl()),
   );
+
+  sl.registerLazySingleton<GetGlossaryUsecase>(
+    () => GetGlossaryUsecase(sl()),
+  );
+  sl.registerLazySingleton<SearchGlossaryUsecase>(
+    () => SearchGlossaryUsecase(sl()),
+  );
 }
 
 void _bloc() {
@@ -314,4 +329,6 @@ void _cubit() {
   sl.registerFactory(() => NowcastCubit(sl()));
 
   sl.registerFactory(() => CelestialCubit(sl()));
+
+  sl.registerFactory(() => GlossaryCubit(sl(), sl()));
 }

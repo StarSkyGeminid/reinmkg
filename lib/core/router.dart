@@ -66,7 +66,7 @@ class AppRoute {
                       create: (context) => sl()..getWeeklyWeather(),
                     ),
                     BlocProvider<EarthquakeCubit>(
-                      create: (context) => sl()..getLastEarthquake(),
+                      create: (context) => sl()..startListening(),
                     ),
                     BlocProvider<NowcastCubit>(
                       create: (context) => sl()..getNowcasts(),

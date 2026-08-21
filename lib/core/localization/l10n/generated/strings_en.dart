@@ -483,4 +483,19 @@ class StringsEn extends Strings {
 
   @override
   String get alwaysDownLabel => 'Never Rises';
+
+  @override
+  String get glossaryTitle => 'Glossary';
+
+  @override
+  String get glossarySubtitle => 'Weather and earthquake terms';
+
+  @override
+  String get glossarySearchHint => 'Search terms...';
+
+  @override
+  String get glossaryNoResults => 'No results found';
+
+  @override
+  String get informationSectionTitle => 'Information';
 }

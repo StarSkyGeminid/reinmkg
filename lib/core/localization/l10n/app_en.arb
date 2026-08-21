@@ -231,5 +231,10 @@
     "waxingLabel": "Waxing",
     "waningLabel": "Waning",
     "alwaysUpLabel": "Never Sets",
-    "alwaysDownLabel": "Never Rises"
+    "alwaysDownLabel": "Never Rises",
+    "glossaryTitle": "Glossary",
+    "glossarySubtitle": "Weather and earthquake terms",
+    "glossarySearchHint": "Search terms...",
+    "glossaryNoResults": "No results found",
+    "informationSectionTitle": "Information"
 }

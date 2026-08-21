@@ -483,4 +483,19 @@ class StringsId extends Strings {
 
   @override
   String get alwaysDownLabel => 'Tidak Pernah Terbit';
+
+  @override
+  String get glossaryTitle => 'Glosarium';
+
+  @override
+  String get glossarySubtitle => 'Istilah cuaca dan gempa';
+
+  @override
+  String get glossarySearchHint => 'Cari istilah...';
+
+  @override
+  String get glossaryNoResults => 'Tidak ada hasil';
+
+  @override
+  String get informationSectionTitle => 'Informasi';
 }

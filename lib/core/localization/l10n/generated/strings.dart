@@ -864,6 +864,36 @@ abstract class Strings {
   /// In en, this message translates to:
   /// **'Never Rises'**
   String get alwaysDownLabel;
+
+  /// No description provided for @glossaryTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Glossary'**
+  String get glossaryTitle;
+
+  /// No description provided for @glossarySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Weather and earthquake terms'**
+  String get glossarySubtitle;
+
+  /// No description provided for @glossarySearchHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Search terms...'**
+  String get glossarySearchHint;
+
+  /// No description provided for @glossaryNoResults.
+  ///
+  /// In en, this message translates to:
+  /// **'No results found'**
+  String get glossaryNoResults;
+
+  /// No description provided for @informationSectionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Information'**
+  String get informationSectionTitle;
 }
 
 class _StringsDelegate extends LocalizationsDelegate<Strings> {

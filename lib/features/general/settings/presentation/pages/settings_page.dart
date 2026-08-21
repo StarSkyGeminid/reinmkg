@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:go_router/go_router.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:reinmkg/core/localization/l10n/generated/strings.dart';
 import 'package:reinmkg/core/resources/images.dart';
+import 'package:reinmkg/core/router.dart';
 
 import '../cubit/settings_cubit.dart';
 
@@ -105,6 +107,24 @@ class SettingsPageState extends State<SettingsPage> {
                 ],
               );
             },
+          ),
+        ),
+        Padding(
+          padding: const EdgeInsets.all(16),
+          child: Text(
+            Strings.of(context).informationSectionTitle,
+            style: Theme.of(
+              context,
+            ).textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.bold),
+          ),
+        ),
+        Card(
+          margin: const EdgeInsets.symmetric(horizontal: 16),
+          child: ListTile(
+            title: Text(Strings.of(context).glossaryTitle),
+            subtitle: Text(Strings.of(context).glossarySubtitle),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => context.pushNamed(Routes.glossary.name),
           ),
         ),
         Padding(

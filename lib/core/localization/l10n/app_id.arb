@@ -245,5 +245,10 @@
     "waxingLabel": "Membesar",
     "waningLabel": "Menyusut",
     "alwaysUpLabel": "Tidak Pernah Terbenam",
-    "alwaysDownLabel": "Tidak Pernah Terbit"
+    "alwaysDownLabel": "Tidak Pernah Terbit",
+    "glossaryTitle": "Glosarium",
+    "glossarySubtitle": "Istilah cuaca dan gempa",
+    "glossarySearchHint": "Cari istilah...",
+    "glossaryNoResults": "Tidak ada hasil",
+    "informationSectionTitle": "Informasi"
 }

@@ -20,7 +20,8 @@ enum Routes {
   radar('/radar'),
   satelite('/satelite'),
   nowcast('/nowcast'),
-  maritimeWeather('/maritime_weather');
+  maritimeWeather('/maritime_weather'),
+  glossary('/glossary');
 
   const Routes(this.path);
 
@@ -47,6 +48,18 @@ class AppRoute {
         redirect: (_, _) => Routes.dashboard.path,
       ),
       ..._dashboardSubMenu,
+      GoRoute(
+        path: Routes.glossary.path,
+        name: Routes.glossary.name,
+        pageBuilder: (context, state) => buildPageSlideUpAnimation(
+          context: context,
+          state: state,
+          child: BlocProvider<GlossaryCubit>(
+            create: (context) => sl(),
+            child: const GlossaryPage(),
+          ),
+        ),
+      ),
       StatefulShellRoute.indexedStack(
         builder: (context, state, navigationShell) {
           return MainPage(navigationShell: navigationShell);

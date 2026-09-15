@@ -34,7 +34,7 @@ class _EarthquakeCardState extends State<EarthquakeCard> {
   @override
   void initState() {
     widget.earthquakeStream.listen((earthquake) {
-      mapController.move(earthquake.point!.toLatLng()!, 6);
+      mapController.move(earthquake.toLatLng() ?? const LatLng(-6.175403, 106.824584), 6);
     });
 
     super.initState();
@@ -163,7 +163,7 @@ class _EarthquakeCardState extends State<EarthquakeCard> {
           markers: [
             Marker(
               point:
-                  snapshot.data?.point?.toLatLng() ??
+                  snapshot.data?.toLatLng() ??
                   const LatLng(-6.175403, 106.824584),
               child: const PulsePoint(),
             ),

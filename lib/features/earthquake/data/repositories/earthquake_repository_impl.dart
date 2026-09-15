@@ -99,8 +99,8 @@ class EarthquakeRepositoryImpl implements EarthquakeRepository {
       }
     }
 
-    final LatLng? pa = a.point?.toLatLng();
-    final LatLng? pb = b.point?.toLatLng();
+    final LatLng? pa = a.toLatLng();
+    final LatLng? pb = b.toLatLng();
     if (pa != null && pb != null) {
       final meters = const Distance().distance(pa, pb);
       final km = meters / 1000.0;

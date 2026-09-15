@@ -106,7 +106,7 @@ class EarthquakeTile extends StatelessWidget {
       child: BaseMap(
         mapOptions: MapOptions(
           initialCenter:
-              earthquake.point?.toLatLng() ??
+              earthquake.toLatLng() ??
               const LatLng(-7.8032074, 110.3542454),
           interactionOptions: const InteractionOptions(
             flags: InteractiveFlag.none,
@@ -121,11 +121,11 @@ class EarthquakeTile extends StatelessWidget {
   }
 
   Marker _addMarker(EarthquakeEntity earthquakeEntity) {
-    Color iconColor = _getMarkerColor(earthquakeEntity.depth!);
+    Color iconColor = _getMarkerColor(earthquakeEntity.depth ?? 0);
 
     return Marker(
       point:
-          earthquakeEntity.point!.toLatLng() ??
+          earthquakeEntity.toLatLng() ??
           const LatLng(-7.8032074, 110.3542454),
       width: 80,
       height: 80,
@@ -133,7 +133,7 @@ class EarthquakeTile extends StatelessWidget {
       child: Icon(
         Icons.circle,
         color: iconColor.withValues(alpha: 0.8),
-        size: _getMarkerSize(earthquakeEntity.magnitude!),
+        size: _getMarkerSize(earthquakeEntity.magnitude ?? 0),
       ),
     );
   }

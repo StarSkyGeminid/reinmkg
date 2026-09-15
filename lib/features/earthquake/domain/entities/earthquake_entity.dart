@@ -98,4 +98,15 @@ class EarthquakeEntity extends Equatable {
   }
 
   bool get isFelt => felt != null;
+
+  LatLng? toLatLng() {
+    final fromPoint = point?.toLatLng();
+    if (fromPoint != null) return fromPoint;
+
+    final lat = double.tryParse(latitude?.split(' ').first ?? '');
+    final lng = double.tryParse(longitude?.split(' ').first ?? '');
+    if (lat != null && lng != null) return LatLng(lat, lng);
+
+    return null;
+  }
 }
